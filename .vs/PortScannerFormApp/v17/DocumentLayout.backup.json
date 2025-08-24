@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|d:\\yaz_pro_yonetim\\oy_kullan\\portscannerformapp\\portscannerformapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|solutionrelative:portscannerformapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\portscannerformapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|solutionrelative:portscannerformapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\portscannerformapp\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|solutionrelative:portscannerformapp\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\portscannerformapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|solutionrelative:portscannerformapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\portscannerformapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B2D19268-60F0-4CEC-B560-23EC6EFBC3C0}|PortScannerFormApp\\PortScannerFormApp.csproj|solutionrelative:portscannerformapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PortScannerFormApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 306,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Form1.cs",
+              "RelativeDocumentMoniker": "PortScannerFormApp\\Form1.cs",
+              "ToolTip": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Form1.cs",
+              "RelativeToolTip": "PortScannerFormApp\\Form1.cs",
+              "ViewState": "AgIAADABAAAAAAAAAAAwwFEBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T07:56:07.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Form1.resx",
+              "RelativeDocumentMoniker": "PortScannerFormApp\\Form1.resx",
+              "ToolTip": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Form1.resx",
+              "RelativeToolTip": "PortScannerFormApp\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-02T09:28:52.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\App.config",
+              "RelativeDocumentMoniker": "PortScannerFormApp\\App.config",
+              "ToolTip": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\App.config",
+              "RelativeToolTip": "PortScannerFormApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-02T09:27:21.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Program.cs",
+              "RelativeDocumentMoniker": "PortScannerFormApp\\Program.cs",
+              "ToolTip": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Program.cs",
+              "RelativeToolTip": "PortScannerFormApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T09:05:44.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Form1.cs",
+              "RelativeDocumentMoniker": "PortScannerFormApp\\Form1.cs",
+              "ToolTip": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\Form1.cs [Design]",
+              "RelativeToolTip": "PortScannerFormApp\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T09:05:16.097Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PortScannerFormApp",
+              "DocumentMoniker": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\PortScannerFormApp.csproj",
+              "RelativeDocumentMoniker": "PortScannerFormApp\\PortScannerFormApp.csproj",
+              "ToolTip": "D:\\yaz_pro_yonetim\\oy_kullan\\PortScannerFormApp\\PortScannerFormApp\\PortScannerFormApp.csproj",
+              "RelativeToolTip": "PortScannerFormApp\\PortScannerFormApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-02T08:15:57.598Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 94,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

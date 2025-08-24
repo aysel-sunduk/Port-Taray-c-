@@ -1,0 +1,10 @@
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\bin\Debug\PortScannerFormApp.exe.config
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\bin\Debug\PortScannerFormApp.exe
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\bin\Debug\PortScannerFormApp.pdb
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.csproj.AssemblyReference.cache
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.Form1.resources
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.Properties.Resources.resources
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.csproj.GenerateResource.cache
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.csproj.CoreCompileInputs.cache
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.exe
+D:\yaz_pro_yonetim\oy_kullan\PortScannerFormApp\PortScannerFormApp\obj\Debug\PortScannerFormApp.pdb
